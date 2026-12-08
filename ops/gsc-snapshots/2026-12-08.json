@@ -4,7 +4,7 @@
   "property": "https://kidactivitylab.com/",
   "visibility": "public-summary",
   "collection_mode": "search-console-api-readonly",
-  "collected_at": "2026-12-08T00:06:56.053Z",
+  "collected_at": "2026-12-08T22:07:38.103Z",
   "data_through": "2026-12-06",
   "requested_period_end": "2026-12-06",
   "completeness": "finalized-conservative",
@@ -20,10 +20,10 @@
       "status": "finalized",
       "period_start": "2026-11-09",
       "period_end": "2026-12-06",
-      "latest_known_impressions": 728,
+      "latest_known_impressions": 764,
       "latest_known_clicks": 5,
-      "latest_known_ctr_percent": 0.69,
-      "latest_known_average_position": 15.31,
+      "latest_known_ctr_percent": 0.65,
+      "latest_known_average_position": 15.73,
       "snapshot_date": "2026-12-06",
       "page_rows": [
         {
@@ -36,16 +36,16 @@
         {
           "url": "https://kidactivitylab.com/articles/cardboard-box-car-ramp-preschoolers.html",
           "clicks": 2,
-          "impressions": 371,
-          "ctr_percent": 0.54,
-          "average_position": 8.56
+          "impressions": 386,
+          "ctr_percent": 0.52,
+          "average_position": 8.48
         },
         {
           "url": "https://kidactivitylab.com/collections/engineering-activities-for-4-year-olds.html",
           "clicks": 1,
-          "impressions": 68,
-          "ctr_percent": 1.47,
-          "average_position": 17.03
+          "impressions": 70,
+          "ctr_percent": 1.43,
+          "average_position": 18
         },
         {
           "url": "https://kidactivitylab.com/ages/activities-for-3-year-olds-at-home.html",
@@ -57,23 +57,23 @@
         {
           "url": "https://kidactivitylab.com/ages/activities-for-4-year-olds-at-home.html",
           "clicks": 0,
-          "impressions": 11,
+          "impressions": 12,
           "ctr_percent": 0,
-          "average_position": 24.55
+          "average_position": 23.5
         },
         {
           "url": "https://kidactivitylab.com/ages/stem-activities-for-4-year-olds.html",
           "clicks": 0,
-          "impressions": 29,
+          "impressions": 31,
           "ctr_percent": 0,
-          "average_position": 11.93
+          "average_position": 14.23
         },
         {
           "url": "https://kidactivitylab.com/cards.html",
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 12,
           "ctr_percent": 0,
-          "average_position": 6.25
+          "average_position": 11.25
         },
         {
           "url": "https://kidactivitylab.com/cards/ball-maze-box.html",
@@ -85,9 +85,9 @@
         {
           "url": "https://kidactivitylab.com/cards/cardboard-car-ramp.html",
           "clicks": 0,
-          "impressions": 41,
+          "impressions": 44,
           "ctr_percent": 0,
-          "average_position": 8.07
+          "average_position": 8.05
         },
         {
           "url": "https://kidactivitylab.com/cards/cup-tower.html",
@@ -134,9 +134,9 @@
         {
           "url": "https://kidactivitylab.com/collections/math-activities-for-4-year-olds-at-home.html",
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 10,
           "ctr_percent": 0,
-          "average_position": 10.63
+          "average_position": 11.7
         },
         {
           "url": "https://kidactivitylab.com/collections/no-cut-preschool-activities.html",
@@ -148,9 +148,9 @@
         {
           "url": "https://kidactivitylab.com/collections/no-prep-stem-activities-for-4-year-olds.html",
           "clicks": 0,
-          "impressions": 7,
+          "impressions": 8,
           "ctr_percent": 0,
-          "average_position": 8.71
+          "average_position": 9
         },
         {
           "url": "https://kidactivitylab.com/collections/original-stem-activities-for-4-year-olds.html",
@@ -162,16 +162,16 @@
         {
           "url": "https://kidactivitylab.com/collections/science-experiments-for-4-year-olds.html",
           "clicks": 0,
-          "impressions": 17,
+          "impressions": 18,
           "ctr_percent": 0,
-          "average_position": 13.41
+          "average_position": 13
         },
         {
           "url": "https://kidactivitylab.com/collections/stem-activities-for-preschoolers.html",
           "clicks": 0,
-          "impressions": 66,
+          "impressions": 70,
           "ctr_percent": 0,
-          "average_position": 65.95
+          "average_position": 67.71
         },
         {
           "url": "https://kidactivitylab.com/contributors/riley-hart.html",
@@ -190,9 +190,9 @@
         {
           "url": "https://kidactivitylab.com/video-ideas.html",
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 6,
           "ctr_percent": 0,
-          "average_position": 7
+          "average_position": 9
         }
       ]
     },
@@ -228,7 +228,7 @@
           "indexing_state": "INDEXING_ALLOWED",
           "page_fetch_state": "SUCCESSFUL",
           "robots_txt_state": "ALLOWED",
-          "last_crawl_time": "2026-11-14T19:37:14Z"
+          "last_crawl_time": "2026-12-08T04:38:39Z"
         },
         {
           "url": "https://kidactivitylab.com/collections/no-cut-preschool-activities.html",
